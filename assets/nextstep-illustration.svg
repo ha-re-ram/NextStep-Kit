@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-labelledby="title desc">
+  <title id="title">A thoughtful start</title><desc id="desc">A warm editorial illustration of a desk with a CV, checklist, cup and small plant.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e8eddb"/><stop offset="1" stop-color="#c8d9b8"/></linearGradient><linearGradient id="paper" x2="0" y2="1"><stop stop-color="#fffdf6"/><stop offset="1" stop-color="#f1efe5"/></linearGradient></defs>
+  <rect x="25" y="24" width="590" height="472" rx="170" fill="url(#bg)"/>
+  <circle cx="462" cy="122" r="66" fill="#e99978" opacity=".9"/><circle cx="462" cy="122" r="88" fill="none" stroke="#fff9eb" stroke-opacity=".56"/>
+  <path d="M55 391c75-53 143-57 206-11 53 39 100 47 163 10 61-36 99-43 161-4v110H55z" fill="#78917a" opacity=".29"/>
+  <path d="M104 352h424v43H104z" fill="#694d3c"/><path d="M126 395h18v69h-18zm358 0h18v69h-18z" fill="#493c32"/>
+  <rect x="178" y="144" width="195" height="211" rx="7" transform="rotate(-5 178 144)" fill="#d0d9c8"/><rect x="196" y="133" width="195" height="216" rx="7" transform="rotate(4 196 133)" fill="url(#paper)"/>
+  <path d="m226 172 80 6m-82 17 115 8m-117 11 91 7m-94 27 117 8m-120 11 106 7" stroke="#a5b19d" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="350" cy="170" r="19" fill="#dce7cd"/><path d="M344 170l5 5 10-12" fill="none" stroke="#638250" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="399" y="255" width="90" height="100" rx="8" fill="#dd8b6d"/><path d="M489 273h13a22 22 0 0 1 0 44h-13" fill="none" stroke="#dd8b6d" stroke-width="12"/><ellipse cx="444" cy="254" rx="45" ry="10" fill="#f1c2a5"/><path d="M412 350h65" stroke="#c4765c" stroke-width="3"/>
+  <path d="M138 351c5-40 13-79 44-100 21 25 28 63 23 100m-29-87c-28-12-42-34-37-60 30 4 50 23 55 51m3 12c17-33 39-44 62-38-1 29-19 50-51 59" fill="#5c7c5a"/>
+  <path d="M133 345h76l-10 31h-56z" fill="#d9a777"/><path d="M131 345h80" stroke="#f1d0aa" stroke-width="6"/>
+  <path d="m554 194 7 18 19 1-14 12 5 18-17-10-16 10 4-18-14-12 19-1z" fill="#f7f1d7"/><circle cx="103" cy="130" r="5" fill="#fff8dc"/><circle cx="526" cy="293" r="4" fill="#fff8dc"/><path d="M88 219h20m-10-10v20" stroke="#fff8dc" stroke-width="2" stroke-linecap="round"/>
+</svg>

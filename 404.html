@@ -5,8 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex">
     <meta name="theme-color" content="#19342c">
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="The requested page could not be found on NextStep Kit.">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/script.js" defer></script>
     <title>Page not found | NextStep Kit</title>
   </head>
   <body>
@@ -14,40 +16,39 @@
     <header class="site-header">
       <div class="header-inner">
         <a class="brand" href="/" aria-label="NextStep Kit home">
-          <span class="brand-mark" aria-hidden="true">N<span>.</span>
-          </span>
-          <span class="brand-name">nextstep<span>kit</span>
-          </span>
+          <span class="brand-mark" aria-hidden="true">N<span>.</span></span>
+          <span class="brand-name">nextstep<span>kit</span></span>
         </a>
-        <nav class="primary-nav" aria-label="Main navigation">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span class="menu-label">Menu</span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
           <a href="/#tools">Free tools</a>
-          <a href="/#guides">Guides</a>
-          <a href="/about.html">About</a>
+          <a href="/guides/">Guides</a>
+          <a href="/about/">About</a>
+          <a class="nav-button" href="/#tools">Start here <span aria-hidden="true">↘</span></a>
         </nav>
       </div>
     </header>
     <main id="main">
       <section class="page-hero policy-hero">
         <div class="wrap">
-          <p class="eyebrow">
-            <span class="eyebrow-mark" aria-hidden="true">
-            </span> THAT PAGE ISN’T HERE</p>
-          <h1>Let’s find your<br>
-            <em>next step.</em>
-          </h1>
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> THAT PAGE ISN’T HERE</p>
+          <h1>Let’s find your<br><em>next step.</em></h1>
           <p class="page-deck">The link may be outdated, or the page may have moved.</p>
-          <a class="button button-accent" href="/">Back to the home page <span aria-hidden="true">↗</span>
-          </a>
+          <div class="hero-actions">
+            <a class="button button-accent" href="/">Back to the home page <span aria-hidden="true">↗</span></a>
+            <a class="text-link text-link-light" href="/guides/">Browse the guides <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
       </section>
     </main>
     <footer class="site-footer">
       <div class="wrap footer-legal">
-        <span>© 2026 Premchandra Mahato. All rights reserved.</span>
+        <span>© <span data-copyright-year>2026</span> Premchandra Mahato. All rights reserved.</span>
         <a href="/">NextStep Kit home</a>
       </div>
     </footer>
   </body>
 </html>
-
-

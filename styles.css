@@ -38,13 +38,13 @@ body{
 a{
   color: inherit
 }
-button,input,select{
+button,input,select,textarea{
   font: inherit
 }
-button,a,input,select{
+button,a,input,select,textarea{
   -webkit-tap-highlight-color: transparent
 }
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{
   outline: 3px solid #c47a5d;
   outline-offset: 3px
 }
@@ -431,13 +431,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 }
 .tool-card{
   min-width: 0;
+  display: flex;
+  flex-direction: column;
   padding: 24px 22px;
   background: var(--white);
   border: 1px solid #e4e7de;
   box-shadow: 0 6px 18px rgba(26,48,39,.03)
 }
-.cv-card{
-  grid-row: span 2
+.tool-card .card-link{
+  margin-top: auto;
+  padding-top: 16px
 }
 .tool-meta{
   display: flex;
@@ -604,19 +607,25 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 }
 .tracker-form{
   display: grid;
-  grid-template-columns: minmax(0,1fr) 108px 38px;
   gap: 6px;
   margin-top: 14px
 }
-.tracker-form input,.tracker-form select{
+.tracker-row-main{
+  display: grid;
+  grid-template-columns: minmax(0,1fr) 108px 38px;
+  gap: 6px
+}
+.tracker-form input,.tracker-form select,.bullet-form input,.star-notes textarea{
   min-width: 0;
-  height: 38px;
   padding: 0 10px;
   border: 1px solid #cfd8cb;
   border-radius: 3px;
   background: #fbfcf9;
   color: #253b2e;
   font-size: 14px
+}
+.tracker-form input,.tracker-form select,.bullet-form input{
+  height: 38px
 }
 .tracker-form button{
   height: 38px;
@@ -631,10 +640,151 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .tracker-form button:hover{
   background: #c6e779
 }
+.tool-footer-row,.tool-actions-row{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px
+}
+.compact-button{
+  min-height: 36px;
+  padding: 7px 14px;
+  background: var(--forest);
+  color: white;
+  font-size: 12.5px
+}
+.compact-button:hover:not(:disabled){
+  background: #2d5142
+}
+.compact-button:disabled{
+  opacity: .5;
+  cursor: not-allowed;
+  transform: none
+}
+.subtle-action{
+  padding: 5px 10px;
+  border: 1px solid #cfd8cb;
+  border-radius: 3px;
+  background: #f5f7f1;
+  color: #2f4338;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer
+}
+.subtle-action:hover:not(:disabled){
+  background: #e7ede0;
+  border-color: #aebca9
+}
+.subtle-action:disabled{
+  opacity: .45;
+  cursor: not-allowed
+}
+.ready-pill{
+  margin-left: auto;
+  padding: 3px 9px;
+  border-radius: 12px;
+  background: #e5efda;
+  color: #2f4b28;
+  font-size: 12px;
+  font-weight: 700
+}
+.verb-chips,.filter-pills{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 14px
+}
+.chip-btn,.pill-btn{
+  padding: 4px 10px;
+  border: 1px solid #d1dbcb;
+  border-radius: 14px;
+  background: #f6f8f2;
+  color: #364b3d;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer
+}
+.chip-btn:hover,.pill-btn:hover{
+  background: #e8efe0;
+  border-color: #9eb099
+}
+.pill-btn.is-active{
+  background: var(--forest);
+  border-color: var(--forest);
+  color: white
+}
+.bullet-form{
+  display: grid;
+  gap: 7px;
+  margin-top: 12px
+}
+.bullet-preview{
+  margin-top: 12px;
+  padding: 13px;
+  background: #f5f6f0;
+  border: 1px solid #e4e8de
+}
+.bullet-preview p{
+  margin: 8px 0 0;
+  color: #253b2e;
+  font-size: 14px;
+  line-height: 1.55
+}
+.bullet-preview p.preview-placeholder{
+  color: var(--label-muted);
+  font-style: italic
+}
+.inline-status{
+  color: #3f5d34;
+  font-size: 12px;
+  font-weight: 600
+}
+.timer-group{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto
+}
+.timer-display{
+  min-width: 44px;
+  color: var(--forest);
+  font-size: 13px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums
+}
+.star-notes{
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #ecefe7
+}
+.star-notes summary{
+  color: #31473a;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer
+}
+.summary-hint{
+  color: var(--label-muted);
+  font-weight: 400
+}
+.star-notes textarea{
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px 10px;
+  resize: vertical;
+  line-height: 1.5
+}
+.notes-footer{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px
+}
 .application-list{
   display: grid;
   gap: 0;
-  max-height: 165px;
+  max-height: 175px;
   overflow: auto;
   margin-top: 10px
 }
@@ -651,12 +801,25 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   padding: 8px 0;
   border-top: 1px solid #e9ece5
 }
+.application-main{
+  min-width: 0;
+  display: grid;
+  gap: 2px
+}
 .application-name{
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   color: #2e4235;
-  font-size: 13.5px
+  font-size: 13.5px;
+  font-weight: 600
+}
+.application-meta{
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--label-muted);
+  font-size: 12px
 }
 .application-status{
   max-width: 105px;
@@ -1264,8 +1427,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   .tool-copy{
     min-height: 0
   }
-  .tracker-form input,.tracker-form select{
+  .tracker-form input,.tracker-form select,.bullet-form input,.star-notes textarea{
     font-size: 16px
+  }
+  .timer-group{
+    margin-left: 0
   }
   .guide-card{
     padding: 18px 2px
@@ -1362,7 +1528,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   .question-box{
     min-height: 98px
   }
-  .tracker-form{
+  .tracker-row-main{
     grid-template-columns: minmax(0,1fr) 106px 38px
   }
   .guide-card{
